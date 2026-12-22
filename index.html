@@ -54,17 +54,18 @@
 <div class="en">
 <p>I’m Sirui Jia, a third-year undergraduate studying Electronic Information Science and Technology at <a href="https://www.lzu.edu.cn/">Lanzhou University</a>. I expect to graduate in 2028.</p>
 <p>I study how <strong>neural dynamics</strong> can guide the design of computing hardware. In <a href="#dynamo">Dynamo</a>, I use the recent activity of a neural network to decide when an accelerator can stop iterating. I also work on event-based vision and infrared–visible image fusion on edge devices.</p>
-<p>I’m interested in research internships in neuromorphic computing and plan to pursue a PhD starting in fall 2028. Feel free to <a href="mailto:jiasr2024@lzu.edu.cn">get in touch</a>.</p>
+<p>I’m interested in internships in computer architecture, neuromorphic computing and deep learning performance optimization and plan to pursue a PhD starting in fall 2028. Feel free to <a href="mailto:jiasr2024@lzu.edu.cn">get in touch</a>.</p>
 </div>
 <div class="zh" lang="zh-CN">
 <p>你好，我是贾思睿，<a href="https://www.lzu.edu.cn/">兰州大学</a>电子信息科学与技术专业大三本科生，预计于 2028 年毕业。</p>
 <p>我关注如何利用<strong>神经动力学</strong>指导计算硬件设计。在 <a href="#dynamo">Dynamo</a> 项目中，我通过分析神经网络近期的状态变化，判断加速器何时可以提前结束迭代。我也研究事件视觉，以及如何在边缘设备上高效融合红外与可见光图像。</p>
-<p>我希望参与神经形态计算方向的科研实习，计划于 2028 年秋季攻读博士学位。欢迎<a href="mailto:jiasr2024@lzu.edu.cn">邮件交流</a>。</p>
+<p>我希望参与计算机体系结构、神经形态计算或深度学习性能优化方向的实习，计划于 2028 年秋季攻读博士学位。欢迎<a href="mailto:jiasr2024@lzu.edu.cn">邮件交流</a>。</p>
 </div>
 </section>
 <section id="news"><h2 data-zh="近期动态">News</h2>
 <ul class="timeline">
-<li><time datetime="2026-11" data-zh="2026 年 11 月">Nov 2026</time><div data-zh="完成事件视觉研究，探索如何用同一种神经动力学编码处理四类视觉任务。">I completed a study of a shared neural encoding for four <a href="#vision">event-based vision</a> tasks.</div></li>
+<li><time datetime="2026-12" data-zh="2026 年 12 月">Dec 2026</time><div><span data-zh="我们正在根据 IEEE TPAMI 的大修意见修改">We are revising our </span><a href="#vision" data-zh="事件视觉论文">event vision paper</a><span data-zh="。"> following a major revision decision from IEEE TPAMI.</span></div></li>
+<li><time datetime="2026-11" data-zh="2026 年 11 月">Nov 2026</time><div><span data-zh="我们已向 ACM TACO 和 IEEE TCASAI 分别提交 ">We resubmitted </span><a href="#dynamo">Dynamo</a><span data-zh=" 和 "> to ACM TACO and </span><a href="#sccnn">SCCNN</a><span data-zh=" 的大修稿。"> to IEEE TCASAI after major revisions.</span></div></li>
 <li><time datetime="2026-07" data-zh="2026 年 7 月">Jul 2026</time><div><span data-zh="我与合作者的工作 ">Our paper </span><a href="#slate">SLATE</a><span data-zh=" 被 ICA3PP 2026 录用。"> was accepted at ICA3PP 2026.</span></div></li>
 <li><time datetime="2026-03" data-zh="2026 年 3 月">Mar 2026</time><div><a href="#dwpcnn">DWPCNNFusion</a><span data-zh=" 发表于 "> appeared in </span><em>Infrared Physics &amp; Technology</em>.</div></li>
 </ul></section>
@@ -80,7 +81,7 @@
 <article id="dwpcnn"><h3>DWPCNNFusion: Deep pulse-coupled neural networks incorporating Weber’s law for efficient infrared and visible image fusion</h3>
 <p>Jia Zhao, <b>Sirui Jia</b>, Jing Di, Jing Lian, Yide Ma, Yuelan Xin</p>
 <p class="venue"><em>Infrared Physics &amp; Technology</em>, 154, 106417 (2026)</p>
-<div class="links"><button type="button" aria-controls="dwSummary" aria-expanded="false" data-zh="简介">Summary</button><a href="https://doi.org/10.1016/j.infrared.2026.106417" target="_blank" rel="noopener" data-zh="论文原文">Paper</a><a href="https://github.com/SiruiJia/DWPCNNFusion" target="_blank" rel="noopener" data-zh="GitHub 仓库">GitHub</a><button type="button" aria-controls="bib" aria-expanded="false">BibTeX</button></div>
+<div class="links"><button type="button" aria-controls="dwSummary" aria-expanded="false" data-zh="简介">Summary</button><a href="https://doi.org/10.1016/j.infrared.2026.106417" target="_blank" rel="noopener" data-zh="论文原文">Paper</a><button type="button" aria-controls="bib" aria-expanded="false">BibTeX</button></div>
 <p hidden class="expanded" id="dwSummary" data-zh="我们结合韦伯定律与可学习的耦合权重，将红外图像中的热目标与可见光图像中的纹理融合到一张图像中，并在 MSRS 和 TNO 数据集上测试了模型。">We combine Weber’s law with learnable coupling weights to retain thermal targets and visible texture in a single image. We evaluated the resulting pulse-coupled network on the MSRS and TNO datasets.</p>
 <div hidden class="expanded" id="bib"><pre>@article{zhao2026dwpcnnfusion,
   author = {Zhao, Jia and Jia, Sirui and Di, Jing and Lian, Jing and Ma, Yide and Xin, Yuelan},
@@ -95,12 +96,12 @@
 </section>
 <section id="research"><h2 data-zh="研究项目">Research</h2>
 <article id="dynamo"><h3 data-zh="Dynamo · 神经动力学与硬件协同设计">Dynamo · Designing accelerators around neural dynamics</h3>
-<p class="venue" data-zh="第一作者 · ACM TACO 大修中">First author · In revision at ACM TACO</p>
-<p data-zh="连续耦合神经网络通过多轮迭代更新状态。我利用历史状态判断何时可以停止更新，并结合非线性函数近似和邻域数据复用，在三星 HBM-PIM 架构模型上评估了这一设计。">Continuous-coupled neural networks repeatedly update the state of neighboring neurons. I designed a mechanism that tracks recent states to stop unnecessary updates. I evaluated it alongside approximations of nonlinear functions and a dataflow that reuses neighboring states in a model of Samsung’s HBM-PIM architecture.</p><div class="links"><a href="https://github.com/SiruiJia/Dynamo" target="_blank" rel="noopener" data-zh="GitHub 仓库">GitHub</a></div></article>
-<article id="sccnn"><h3 data-zh="SCCNN · 边缘设备上的红外与可见光图像融合">SCCNN · Image fusion on edge devices</h3><p class="venue" data-zh="第一作者 · IEEE TCASAI 大修中">First author · In revision at IEEE TCASAI</p>
-<p data-zh="为了让红外和可见光图像融合模型适应边缘处理器，我简化了连续耦合神经网络，并将关键帧融合与中间帧插值并行调度。我在昇腾 Atlas 200I DK A2 和 NVIDIA Jetson Orin Nano 上部署并评估了系统。">I simplified a continuous-coupled network for infrared and visible image fusion and scheduled keyframe fusion alongside frame interpolation. I deployed and measured the system on the Ascend Atlas 200I DK A2 and NVIDIA Jetson Orin Nano.</p></article>
-<article id="vision"><h3 data-zh="面向事件视觉的人工背侧视觉通路">An artificial dorsal stream for event-based vision</h3><p class="venue" data-zh="共同第一作者（署名第二） · IEEE TPAMI 在审">Co-first author (listed second) · Under review at IEEE TPAMI</p>
-<p data-zh="事件相机逐像素记录亮度变化。我们把事件流编码为周期性或混沌响应，在光流估计、运动分割、目标检测和单目深度估计中研究这一表示的适用性。">Event cameras record changes in brightness at individual pixels. We encoded these events as periodic or chaotic responses and studied the same representation across optical flow, motion segmentation, object detection and monocular depth estimation.</p><div class="links"><a href="https://github.com/SiruiJia/Artificial-Dorsal-Stream" target="_blank" rel="noopener" data-zh="GitHub 仓库">GitHub</a></div></article>
+<p class="venue" data-zh="第一作者 · ACM TACO 大修稿已提交">First author · Revised manuscript submitted to ACM TACO</p>
+<p data-zh="连续耦合神经网络通过多轮迭代更新状态。我利用历史状态判断何时可以停止更新，并结合非线性函数近似和邻域数据复用，在三星 HBM-PIM 架构模型上评估了这一设计。">Continuous-coupled neural networks repeatedly update the state of neighboring neurons. I designed a mechanism that tracks recent states to stop unnecessary updates. I evaluated it alongside approximations of nonlinear functions and a dataflow that reuses neighboring states in a model of Samsung’s HBM-PIM architecture.</p></article>
+<article id="sccnn"><h3 data-zh="SCCNN · 边缘设备上的红外与可见光图像融合">SCCNN · Image fusion on edge devices</h3><p class="venue" data-zh="第一作者 · IEEE TCASAI 大修稿已提交">First author · Revised manuscript submitted to IEEE TCASAI</p>
+<p data-zh="为了让红外和可见光图像融合模型适应边缘处理器，我简化了连续耦合神经网络，并将关键帧融合与中间帧插值并行调度。我在昇腾 Atlas 200I DK A2 和 NVIDIA Jetson Orin Nano 上部署并评估了系统。">I simplified a continuous-coupled network for infrared and visible image fusion and scheduled keyframe fusion alongside frame interpolation. I deployed and measured the system on the Ascend Atlas 200I DK A2 and NVIDIA Jetson Orin Nano.</p><div class="links"><a href="https://github.com/SiruiJia/SCCNN" target="_blank" rel="noopener" data-zh="项目代码">Code</a></div></article>
+<article id="vision"><h3 data-zh="面向事件视觉的人工背侧视觉通路">An artificial dorsal stream for event-based vision</h3><p class="venue" data-zh="共同第一作者（署名第二） · IEEE TPAMI 大修中">Co-first author (listed second) · Major revision in progress at IEEE TPAMI</p>
+<p data-zh="事件相机逐像素记录亮度变化。我们把事件流编码为周期性或混沌响应，在光流估计、运动分割、目标检测和单目深度估计中研究这一表示的适用性。">Event cameras record changes in brightness at individual pixels. We encoded these events as periodic or chaotic responses and studied the same representation across optical flow, motion segmentation, object detection and monocular depth estimation.</p></article>
 </section>
 <section id="honors"><h2 data-zh="荣誉与奖励">Honors</h2>
 <p data-zh="全球校园人工智能算法精英大赛（AIC）国家级一等奖">National First Prize, Global Campus Artificial Intelligence Algorithm Elite Competition (AIC)</p><p data-zh="兰州大学校级奖学金">University Scholarship, Lanzhou University</p></section>
